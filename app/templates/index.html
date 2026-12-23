@@ -1,0 +1,708 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Duocode Nexus | Technology, Software & Data Analytics Solutions{% endblock %}
+
+{% block meta_description %}
+Duocode Nexus provides web development, custom software, mobile applications, data analytics and business intelligence, and digital marketing solutions for businesses and institutions.
+{% endblock %}
+
+{% block og_title %}Duocode Nexus | Building digital future{% endblock %}
+
+{% block og_description %}
+We combine technology, creativity, innovation and data-driven thinking to build digital solutions that solve problems and create opportunities.
+{% endblock %}
+
+{% block content %}
+
+<!-- =====================================================
+     HERO: SIMPLE, BOLD AND IMAGE-LED
+====================================================== -->
+<section class="hero-section hero-photo-hero">
+    <div class="container hero-grid">
+        <div class="hero-content reveal">
+
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                TECHNOLOGY. CREATIVITY. INNOVATION.
+            </span>
+
+            <h1>
+                We Build Digital Solutions
+                <span>That Move Businesses Forward.</span>
+            </h1>
+
+            <p class="hero-description">
+                Websites, software, mobile applications and data-driven
+                solutions that help organisations work smarter and grow.
+            </p>
+
+            <div class="hero-actions">
+                <a href="{{ url_for('main.contact') }}" class="btn btn-primary">
+                    Start a Project <span aria-hidden="true">&rarr;</span>
+                </a>
+
+                <a href="{{ url_for('main.portfolio') }}" class="btn btn-outline">
+                    Explore Our Work
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span class="hero-note-dot"></span>
+                Building digital future.
+            </div>
+
+        </div>
+    </div>
+
+    <div class="hero-bottom-line"></div>
+</section>
+
+
+<!-- DUOCODE NEXUS - COMPANY STATISTICS -->
+<section class="stats-section" aria-label="Duocode Nexus at a glance">
+    <div class="container stats-grid">
+
+        <div class="stat-item">
+            <span class="stat-number"
+                  data-counter="5"
+                  data-pad="2">00</span>
+            <span class="stat-label">Core Service Pillars</span>
+        </div>
+
+        <div class="stat-item">
+            <span class="stat-number"
+                  data-counter="7"
+                  data-suffix="+"
+                  data-pad="2">00+</span>
+            <span class="stat-label">Featured Projects</span>
+        </div>
+
+        <div class="stat-item">
+            <span class="stat-number"
+                  data-counter="4"
+                  data-pad="2">00</span>
+            <span class="stat-label">Development Stages</span>
+        </div>
+
+        <div class="stat-item">
+            <span class="stat-number"
+                  data-counter="100"
+                  data-suffix="%"
+                  data-pad="0">0%</span>
+            <span class="stat-label">Commitment to Quality</span>
+        </div>
+
+    </div>
+</section>
+<!-- =====================================================
+     WHO WE SERVE
+====================================================== -->
+<section class="audience-section">
+    <div class="container audience-inner">
+
+        <span class="audience-label">WHO WE WORK WITH</span>
+
+        <div class="audience-list">
+            <span>Businesses</span>
+            <span>Schools & Institutions</span>
+            <span>Organisations</span>
+            <span>Entrepreneurs</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================================
+     OUR SERVICES
+====================================================== -->
+<section class="section services-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    OUR SERVICES
+                </span>
+
+                <h2>
+                    Technology and insight
+                    <span>for meaningful progress.</span>
+                </h2>
+            </div>
+
+            <p>
+                Different challenges require different solutions.
+                We bring together digital development, software engineering,
+                data analysis and creative thinking to help organisations
+                operate, communicate and grow.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <!-- WEB DEVELOPMENT -->
+            <article class="service-card reveal">
+                <div class="service-number">01</div>
+                <div class="service-icon">&lt;/&gt;</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    We create responsive websites and web platforms that
+                    help organisations establish credibility, communicate
+                    their offerings and connect with customers online.
+                </p>
+
+                <ul class="service-features">
+                    <li>Business and corporate websites</li>
+                    <li>E-commerce platforms</li>
+                    <li>Web applications</li>
+                    <li>Website maintenance</li>
+                </ul>
+
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore service <span>&rarr;</span>
+                </a>
+            </article>
+
+
+            <!-- SOFTWARE SOLUTIONS -->
+            <article class="service-card reveal">
+                <div class="service-number">02</div>
+                <div class="service-icon">&diams;</div>
+
+                <h3>Software Solutions</h3>
+
+                <p>
+                    We develop purpose-built software that helps
+                    organisations manage operations, organise information,
+                    streamline workflows and address specific business needs.
+                </p>
+
+                <ul class="service-features">
+                    <li>Custom business software</li>
+                    <li>Management information systems</li>
+                    <li>Workflow automation</li>
+                    <li>Operational platforms</li>
+                </ul>
+
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore service <span>&rarr;</span>
+                </a>
+            </article>
+
+
+            <!-- MOBILE APPLICATIONS -->
+            <article class="service-card reveal">
+                <div class="service-number">03</div>
+                <div class="service-icon">&square;</div>
+
+                <h3>Mobile Applications</h3>
+
+                <p>
+                    We develop mobile experiences that make services,
+                    information and digital interactions more accessible
+                    to customers, employees and communities.
+                </p>
+
+                <ul class="service-features">
+                    <li>Business mobile applications</li>
+                    <li>Customer-facing applications</li>
+                    <li>Digital service experiences</li>
+                    <li>Mobile-friendly solutions</li>
+                </ul>
+
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore service <span>&rarr;</span>
+                </a>
+            </article>
+
+
+            <!-- DATA ANALYTICS -->
+            <article class="service-card reveal">
+                <div class="service-number">04</div>
+                <div class="service-icon">&nearr;</div>
+
+                <h3>Data Analytics & Business Intelligence</h3>
+
+                <p>
+                    We help organisations turn raw information into
+                    meaningful insights through structured analysis,
+                    visualisation and reporting that supports informed
+                    decision-making.
+                </p>
+
+                <ul class="service-features">
+                    <li>Data cleaning and preparation</li>
+                    <li>Exploratory and statistical analysis</li>
+                    <li>Interactive dashboards</li>
+                    <li>Business intelligence and reporting</li>
+                </ul>
+
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore service <span>&rarr;</span>
+                </a>
+            </article>
+
+
+            <!-- DIGITAL MARKETING -->
+            <article class="service-card reveal">
+                <div class="service-number">05</div>
+                <div class="service-icon">&target;</div>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    We help brands improve their digital visibility,
+                    reach relevant audiences, communicate their value
+                    and build meaningful connections through online channels.
+                </p>
+
+                <ul class="service-features">
+                    <li>Digital marketing strategy</li>
+                    <li>Search visibility</li>
+                    <li>Content and online engagement</li>
+                    <li>Campaign performance analysis</li>
+                </ul>
+
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore service <span>&rarr;</span>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- =====================================================
+     THE CHALLENGES WE ADDRESS
+====================================================== -->
+<section class="section approach-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    UNDERSTANDING YOUR CHALLENGES
+                </span>
+
+                <h2>
+                    Technology should solve
+                    <span>real problems.</span>
+                </h2>
+            </div>
+
+            <p>
+                Digital transformation is not simply about adopting new
+                technology. It is about understanding what needs to improve
+                and selecting the right tools to make that improvement possible.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+                <div class="service-number">CHALLENGE 01</div>
+                <h3>Limited Digital Visibility</h3>
+                <p>
+                    Organisations may struggle to communicate their value,
+                    showcase their services and reach customers effectively.
+                </p>
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore digital solutions <span>&rarr;</span>
+                </a>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">CHALLENGE 02</div>
+                <h3>Manual and Disconnected Processes</h3>
+                <p>
+                    Repetitive tasks and fragmented information can make
+                    everyday operations difficult to coordinate and manage.
+                </p>
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore software solutions <span>&rarr;</span>
+                </a>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">CHALLENGE 03</div>
+                <h3>Underutilised Organisational Data</h3>
+                <p>
+                    Valuable information may remain scattered across
+                    records and spreadsheets without providing clear
+                    insights into organisational performance.
+                </p>
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore data analytics <span>&rarr;</span>
+                </a>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">CHALLENGE 04</div>
+                <h3>Limited Customer Engagement</h3>
+                <p>
+                    Organisations need effective ways to communicate
+                    with their audiences, make services accessible
+                    and maintain meaningful digital relationships.
+                </p>
+                <a href="{{ url_for('main.services') }}" class="text-link">
+                    Explore our services <span>&rarr;</span>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- =====================================================
+     OUR APPROACH
+====================================================== -->
+<section class="section approach-section">
+    <div class="container approach-grid">
+
+        <div class="approach-visual reveal">
+            <img
+                src="{{ url_for('static', filename='images/duocode-approach.jpg') }}"
+                alt="Professional collaborating on a MacBook during a design discussion"
+                loading="lazy"
+                decoding="async"
+            >
+            <div class="approach-image-caption">
+                <span>THINK. CREATE. BUILD. GROW.</span>
+            </div>
+        </div>
+
+        <div class="approach-content reveal">
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                THE DUOCODE APPROACH
+            </span>
+
+            <h2>
+                Understand the challenge.
+                <span>Engineer the solution.</span>
+            </h2>
+
+            <p>
+                We believe effective technology begins with understanding.
+                Before considering a website, application, software platform
+                or analytical tool, it is important to understand the people
+                who will use it and the problem it is intended to solve.
+            </p>
+
+            <p>
+                Our approach brings together problem-solving, technical
+                development, creative thinking and attention to detail.
+                The objective is to build solutions that are relevant,
+                practical and aligned with the needs of the organisation.
+            </p>
+
+            <a href="{{ url_for('main.about') }}" class="btn btn-dark">
+                Discover Duocode Nexus <span>&rarr;</span>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================================
+     OUR WORK
+====================================================== -->
+<section class="section portfolio-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    SELECTED WORK
+                </span>
+
+                <h2>
+                    Practical ideas.
+                    <span>Digital experiences.</span>
+                </h2>
+            </div>
+
+            <p>
+                Explore selected projects and collaborations across
+                different industries. Each reflects a different
+                organisational need and digital opportunity.
+            </p>
+        </div>
+
+                <div class="portfolio-grid">
+
+            <!-- 01. LIZOLA FASHION -->
+            <article class="portfolio-card portfolio-card-large reveal">
+                <div class="portfolio-image portfolio-image-lizola">
+                    <span class="portfolio-placeholder">LIZOLA</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Lizola Fashion</h3>
+                        <span>Fashion &middot; E-Commerce</span>
+                        <p>
+                            An e-commerce project focused on presenting
+                            fashion products through a digital shopping
+                            experience.
+                        </p>
+                    </div>
+                    <span class="portfolio-index">01</span>
+                </div>
+            </article>
+
+            <!-- 02. BURHANI ENGINEERS -->
+            <article class="portfolio-card reveal">
+                <div class="portfolio-image portfolio-image-burhani">
+                    <span class="portfolio-placeholder">BE</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Burhani Engineers</h3>
+                        <span>Engineering &middot; Corporate</span>
+                        <p>
+                            A corporate digital presence for communicating
+                            engineering services and business identity.
+                        </p>
+                    </div>
+                    <span class="portfolio-index">02</span>
+                </div>
+            </article>
+
+            <!-- 03. MKURUGENZI -->
+            <a href="https://mkurugenzi.ke/"
+               class="portfolio-card reveal"
+               target="_blank" rel="noopener noreferrer">
+                <div class="portfolio-image portfolio-image-mkurugenzi">
+                    <span class="portfolio-placeholder">MKURUGENZI</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Mkurugenzi</h3>
+                        <span>Fashion &middot; E-Commerce</span>
+                        <p>
+                            A fashion e-commerce collaboration developed
+                            through a partnership.
+                        </p>
+                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
+                    </div>
+                    <span class="portfolio-index">03</span>
+                </div>
+            </a>
+
+            <!-- 04. BESPOKE CASKETS -->
+            <a href="https://bespokecasketske.com/"
+               class="portfolio-card reveal"
+               target="_blank" rel="noopener noreferrer">
+                <div class="portfolio-image portfolio-image-bespoke">
+                    <span class="portfolio-placeholder">BESPOKE</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Bespoke Caskets</h3>
+                        <span>Business &middot; E-Commerce</span>
+                        <p>
+                            A business website and e-commerce platform
+                            supporting product presentation and customer
+                            enquiries.
+                        </p>
+                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
+                    </div>
+                    <span class="portfolio-index">04</span>
+                </div>
+            </a>
+
+            <!-- 05. BARRACUDA RESORT -->
+            <a href="https://barracudaresort.ac.ke/"
+               class="portfolio-card reveal"
+               target="_blank" rel="noopener noreferrer">
+                <div class="portfolio-image portfolio-image-barracuda">
+                    <span class="portfolio-placeholder">BARRACUDA</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Barracuda Resort</h3>
+                        <span>Hospitality &middot; Resort Website</span>
+                        <p>
+                            A hospitality digital platform featuring a
+                            public resort website, accommodation booking
+                            and management functionality.
+                        </p>
+                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
+                    </div>
+                    <span class="portfolio-index">05</span>
+                </div>
+            </a>
+
+            <!-- 06. ACACIA RIDGE SCHOOLS -->
+            <a href="https://acaciaridgeschools.com/"
+               class="portfolio-card reveal"
+               target="_blank" rel="noopener noreferrer">
+                <div class="portfolio-image portfolio-image-acacia">
+                    <span class="portfolio-placeholder">ACACIA RIDGE</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Acacia Ridge Schools</h3>
+                        <span>Education &middot; School Website</span>
+                        <p>
+                            A digital presence for a school communicating
+                            its educational offering, learning environment
+                            and institutional identity.
+                        </p>
+                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
+                    </div>
+                    <span class="portfolio-index">06</span>
+                </div>
+            </a>
+
+            <!-- 07. KINGS & QUEENS ACADEMY -->
+            <article class="portfolio-card reveal">
+                <div class="portfolio-image portfolio-image-kings">
+                    <span class="portfolio-placeholder">KINGS & QUEENS</span>
+                    <span class="portfolio-open">&nearr;</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Kings &amp; Queens Academy</h3>
+                        <span>Education &middot; School Website</span>
+                        <p>
+                            An ongoing school website development project
+                            focused on presenting the institution and its
+                            educational programmes.
+                        </p>
+                        <span class="portfolio-status">ONGOING PROJECT</span>
+                    </div>
+                    <span class="portfolio-index">07</span>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="portfolio-footer reveal">
+            <a href="{{ url_for('main.portfolio') }}" class="btn btn-outline-dark">
+                View Our Portfolio <span>&rarr;</span>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================================
+     HOW WE WORK
+====================================================== -->
+<section class="section services-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    OUR WORKING PROCESS
+                </span>
+
+                <h2>
+                    From an idea
+                    <span>to a working solution.</span>
+                </h2>
+            </div>
+
+            <p>
+                A thoughtful development process helps ensure that
+                the final solution responds to the original objectives,
+                user requirements and intended outcomes.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+                <div class="service-number">STEP 01</div>
+                <h3>Discovery</h3>
+                <p>
+                    We discuss your goals, understand the challenge,
+                    identify your audience and clarify what the solution
+                    needs to accomplish.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">STEP 02</div>
+                <h3>Planning & Design</h3>
+                <p>
+                    We translate requirements into a structured solution,
+                    considering functionality, user experience,
+                    architecture and project scope.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">STEP 03</div>
+                <h3>Development</h3>
+                <p>
+                    We build the solution through an organised
+                    development process, focusing on functionality,
+                    usability and quality.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">STEP 04</div>
+                <h3>Testing & Deployment</h3>
+                <p>
+                    We review the solution, address identified issues
+                    and prepare it for delivery and use.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================================
+     CLOSING CTA
+====================================================== -->
+<section class="closing-cta">
+    <div class="container closing-cta-inner reveal">
+
+        <span class="eyebrow">
+            <span class="eyebrow-line"></span>
+            YOUR NEXT CHAPTER STARTS HERE
+        </span>
+
+        <h2>Let's Build Something <span>Remarkable Together.</span></h2>
+
+        <p>
+            Whether you are starting with an idea, improving an existing
+            process or exploring new digital opportunities, let's discuss
+            how the right technology can help move your organisation forward.
+        </p>
+
+        <a href="{{ url_for('main.contact') }}" class="btn btn-primary">
+            Talk to Duocode <span>&rarr;</span>
+        </a>
+
+        <div class="closing-decoration closing-decoration-one"></div>
+        <div class="closing-decoration closing-decoration-two"></div>
+
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,278 @@
+{% extends "base.html" %}
+
+{% block title %}About Us | Duocode Nexus{% endblock %}
+
+{% block meta_description %}
+Discover Duocode Nexus, a digital solutions company driven by technology, creativity and innovation. We turn ideas into practical digital experiences.
+{% endblock %}
+
+{% block og_title %}About Duocode Nexus | Building Digital Future{% endblock %}
+
+{% block og_description %}
+Get to know Duocode Nexus and our approach to creating meaningful digital solutions.
+{% endblock %}
+
+{% block content %}
+
+<!-- ABOUT HERO -->
+<section class="hero-section">
+    <div class="container hero-grid">
+        <div class="hero-content reveal">
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                GET TO KNOW US
+            </span>
+
+            <h1>
+                We Turn Ideas Into
+                <span>Digital Possibilities.</span>
+            </h1>
+
+            <p class="hero-description">
+                Duocode Nexus brings technology, creativity and innovation
+                together to help businesses and organisations embrace
+                the opportunities of the digital world.
+            </p>
+
+            <div class="hero-actions">
+                <a href="{{ url_for('main.services') }}" class="btn btn-primary">
+                    Explore Our Services <span>→</span>
+                </a>
+
+                <a href="{{ url_for('main.contact') }}" class="btn btn-outline">
+                    Let's Talk
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal">
+    <div class="hero-visual-frame shared-hero-image-frame">
+        <img
+            src="{{ url_for('static', filename='images/duocode-shared-hero.jpg') }}"
+            alt="Laptop displaying lines of programming code on a busy desk"
+            class="shared-hero-image"
+            loading="eager"
+            decoding="async">
+        <div class="shared-hero-image-overlay"></div>
+        <div class="shared-hero-image-caption">
+            <span>DUOCODE NEXUS</span>
+            <strong>Building digital future.</strong>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+
+
+<!-- WHO WE ARE -->
+<section class="section approach-section">
+    <div class="container approach-grid">
+        <div class="approach-visual reveal shared-approach-photo">
+    <div class="shared-hero-image-frame">
+        <img
+            src="{{ url_for('static', filename='images/duocode-shared-hero.jpg') }}"
+            alt="Laptop displaying programming code on a busy desk"
+            class="shared-hero-image"
+            loading="lazy"
+            decoding="async">
+        <div class="shared-hero-image-overlay"></div>
+        <div class="shared-hero-image-caption">
+            <span>DUOCODE NEXUS</span>
+            <strong>Building digital future.</strong>
+        </div>
+    </div>
+</div>
+
+        <div class="approach-content reveal">
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                WHO WE ARE
+            </span>
+
+            <h2>
+                A digital partner
+                <span>for forward thinkers.</span>
+            </h2>
+
+            <p>
+                Duocode Nexus is a digital solutions brand focused on
+                helping individuals, businesses and institutions make
+                meaningful use of technology.
+            </p>
+
+            <p>
+                We believe digital products should do more than look
+                impressive. They should solve problems, simplify work,
+                improve experiences and create opportunities.
+            </p>
+
+            <p>
+                Through web development, software solutions, mobile
+                applications and digital marketing, we help transform
+                ideas into practical digital experiences.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<!-- OUR PURPOSE -->
+<section class="section services-section">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    WHAT DRIVES US
+                </span>
+
+                <h2>
+                    Guided by purpose.
+                    <span>Driven by possibilities.</span>
+                </h2>
+            </div>
+
+            <p>
+                Our work is shaped by a commitment to useful technology,
+                thoughtful creativity and continuous improvement.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+                <div class="service-number">01</div>
+                <div class="service-icon">◎</div>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To contribute to a future where technology and
+                    creativity open new possibilities for people,
+                    businesses and organisations.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">02</div>
+                <div class="service-icon">✦</div>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To create practical, thoughtful and effective
+                    digital solutions that help turn ideas into
+                    meaningful results.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">03</div>
+                <div class="service-icon">◇</div>
+
+                <h3>Our Values</h3>
+
+                <p>
+                    Creativity, reliability, purposeful innovation,
+                    continuous learning and a commitment to delivering
+                    work that serves real needs.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OUR APPROACH -->
+<section class="section approach-section">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    HOW WE WORK
+                </span>
+
+                <h2>
+                    From the first idea
+                    <span>to the finished solution.</span>
+                </h2>
+            </div>
+
+            <p>
+                We approach every project as an opportunity to
+                understand a need, develop an idea and create
+                something useful.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+                <div class="service-number">01</div>
+                <h3>Understand</h3>
+                <p>
+                    We begin by understanding your goals, challenges,
+                    audience and the problem your project needs to solve.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">02</div>
+                <h3>Imagine & Design</h3>
+                <p>
+                    We explore ideas and shape a solution around
+                    usability, functionality and your intended outcomes.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">03</div>
+                <h3>Develop</h3>
+                <p>
+                    We bring the solution to life through thoughtful
+                    design and development.
+                </p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="service-number">04</div>
+                <h3>Improve</h3>
+                <p>
+                    We value feedback, refinement and continuous
+                    improvement as part of building better digital
+                    experiences.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT CTA -->
+<section class="closing-cta">
+    <div class="container closing-cta-inner reveal">
+        <span class="eyebrow">
+            <span class="eyebrow-line"></span>
+            LET'S CREATE SOMETHING MEANINGFUL
+        </span>
+
+        <h2>
+            Have an Idea?
+            <span>Let's Make It Happen.</span>
+        </h2>
+
+        <p>
+            Tell us what you are thinking about. Let's explore
+            how technology can help bring it to life.
+        </p>
+
+        <a href="{{ url_for('main.contact') }}" class="btn btn-primary">
+            Start a Conversation <span>→</span>
+        </a>
+    </div>
+</section>
+
+{% endblock %}

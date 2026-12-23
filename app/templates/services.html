@@ -1,0 +1,307 @@
+{% extends "base.html" %}
+
+{% block title %}Our Services | Web, Software & Data Analytics | Duocode Nexus{% endblock %}
+
+{% block meta_description %}
+Explore Duocode Nexus services including web development, custom software, mobile applications, data analytics and business intelligence, and digital marketing.
+{% endblock %}
+
+{% block og_title %}Digital Services | Duocode Nexus{% endblock %}
+
+{% block og_description %}
+Explore web development, custom software, mobile applications, data analytics and digital marketing solutions that help organisations work smarter and grow.
+{% endblock %}
+
+{% block content %}
+
+<!-- SERVICES HERO -->
+<section class="hero-section">
+    <div class="container hero-grid">
+        <div class="hero-content reveal">
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                OUR SERVICES
+            </span>
+
+            <h1>
+                Technology That
+                <span>Moves You Forward.</span>
+            </h1>
+
+            <p class="hero-description">
+                From professional websites and custom software to mobile
+                applications, data analytics and digital marketing,
+                we create solutions that help organisations connect,
+                make informed decisions, operate efficiently and grow.
+            </p>
+
+            <div class="hero-actions">
+                <a href="{{ url_for('main.contact') }}" class="btn btn-primary">
+                    Discuss Your Project <span>→</span>
+                </a>
+
+                <a href="{{ url_for('main.portfolio') }}" class="btn btn-outline">
+                    View Our Work
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal">
+    <div class="hero-visual-frame shared-hero-image-frame">
+        <img
+            src="{{ url_for('static', filename='images/duocode-shared-hero.jpg') }}"
+            alt="Laptop displaying lines of programming code on a busy desk"
+            class="shared-hero-image"
+            loading="eager"
+            decoding="async">
+        <div class="shared-hero-image-overlay"></div>
+        <div class="shared-hero-image-caption">
+            <span>DUOCODE NEXUS</span>
+            <strong>Building digital future.</strong>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+
+
+<!-- SERVICES INTRODUCTION -->
+<section class="section services-section">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    WHAT WE OFFER
+                </span>
+
+                <h2>
+                    The right digital tools
+                    <span>for your ambitions.</span>
+                </h2>
+            </div>
+
+            <p>
+                From building your digital presence and improving business
+                operations to understanding your data and reaching
+                customers, our five service areas address practical
+                organisational needs through thoughtful design,
+                technology and data-driven thinking.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+                <div class="service-number">01</div>
+                <div class="service-icon">⌘</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Your website is often the first interaction people
+                    have with your brand. We create modern, responsive
+                    websites that communicate your value and give
+                    visitors a meaningful experience.
+                </p>
+
+                <ul class="service-features">
+                    <li>Business and corporate websites</li>
+                    <li>E-commerce websites</li>
+                    <li>Portfolio and personal websites</li>
+                    <li>Website redesign and maintenance</li>
+                    <li>Responsive and mobile-friendly design</li>
+                </ul>
+
+                <a href="{{ url_for('main.contact') }}" class="text-link">
+                    Start a web project <span>→</span>
+                </a>
+            </article>
+
+
+            <article class="service-card reveal">
+                <div class="service-number">02</div>
+                <div class="service-icon">⚙</div>
+
+                <h3>Software Solutions</h3>
+
+                <p>
+                    We develop purpose-driven software to help
+                    organisations manage operations, organise
+                    information and improve everyday workflows.
+                </p>
+
+                <ul class="service-features">
+                    <li>Custom business applications</li>
+                    <li>Management and operational systems</li>
+                    <li>Workflow and process automation</li>
+                    <li>Information management solutions</li>
+                    <li>System enhancements and maintenance</li>
+                </ul>
+
+                <a href="{{ url_for('main.contact') }}" class="text-link">
+                    Discuss a software project <span>→</span>
+                </a>
+            </article>
+
+
+            <article class="service-card reveal">
+                <div class="service-number">03</div>
+                <div class="service-icon">▣</div>
+
+                <h3>Mobile Applications</h3>
+
+                <p>
+                    We help bring services and ideas closer to users
+                    through practical mobile application experiences
+                    designed around accessibility and usability.
+                </p>
+
+                <ul class="service-features">
+                    <li>Mobile application development</li>
+                    <li>Business-focused mobile solutions</li>
+                    <li>User-friendly application interfaces</li>
+                    <li>Application functionality and integration</li>
+                    <li>Application improvements and support</li>
+                </ul>
+
+                <a href="{{ url_for('main.contact') }}" class="text-link">
+                    Discuss an app idea <span>→</span>
+                </a>
+            </article>
+
+
+            
+            <article class="service-card reveal">
+                <div class="service-number">04</div>
+                <div class="service-icon">?</div>
+
+                <h3>Data Analytics & Business Intelligence</h3>
+
+                <p>
+                    We help organisations turn raw data into meaningful
+                    insights. Through structured analysis, visualisation
+                    and reporting, we make information easier to understand
+                    and use in everyday decision-making.
+                </p>
+
+                <ul class="service-features">
+                    <li>Data cleaning and preparation</li>
+                    <li>Exploratory and statistical analysis</li>
+                    <li>Interactive dashboards and visualisation</li>
+                    <li>Business intelligence and reporting</li>
+                    <li>Trend analysis and decision support</li>
+                </ul>
+
+                <a href="{{ url_for('main.contact') }}" class="text-link">
+                    Discuss your data needs <span>?</span>
+                </a>
+            </article>
+
+
+<article class="service-card reveal">
+                <div class="service-number">05</div>
+                <div class="service-icon">↗</div>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    We help brands strengthen their online visibility,
+                    reach relevant audiences and build meaningful
+                    connections through digital channels.
+                </p>
+
+                <ul class="service-features">
+                    <li>Search engine optimisation (SEO)</li>
+                    <li>Social media marketing</li>
+                    <li>Digital brand visibility</li>
+                    <li>Online marketing campaigns</li>
+                    <li>Content and digital strategy</li>
+                </ul>
+
+                <a href="{{ url_for('main.contact') }}" class="text-link">
+                    Grow your digital presence <span>→</span>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OUR COMMITMENT -->
+<section class="section approach-section">
+    <div class="container approach-grid">
+        <div class="approach-visual reveal shared-approach-photo">
+    <div class="shared-hero-image-frame">
+        <img
+            src="{{ url_for('static', filename='images/duocode-shared-hero.jpg') }}"
+            alt="Laptop displaying programming code on a busy desk"
+            class="shared-hero-image"
+            loading="lazy"
+            decoding="async">
+        <div class="shared-hero-image-overlay"></div>
+        <div class="shared-hero-image-caption">
+            <span>DUOCODE NEXUS</span>
+            <strong>Building digital future.</strong>
+        </div>
+    </div>
+</div>
+
+        <div class="approach-content reveal">
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                OUR COMMITMENT
+            </span>
+
+            <h2>
+                Solutions with
+                <span>a purpose.</span>
+            </h2>
+
+            <p>
+                We believe good technology should make a meaningful
+                difference. That is why we focus on understanding
+                your objectives before recommending a solution.
+            </p>
+
+            <p>
+                Whether you need a website, a software platform,
+                a mobile application or stronger digital visibility,
+                we aim to create something useful, accessible and
+                aligned with your goals.
+            </p>
+
+            <a href="{{ url_for('main.about') }}" class="btn btn-dark">
+                Learn About Us <span>→</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- SERVICES CTA -->
+<section class="closing-cta">
+    <div class="container closing-cta-inner reveal">
+        <span class="eyebrow">
+            <span class="eyebrow-line"></span>
+            LET'S WORK TOGETHER
+        </span>
+
+        <h2>
+            Have a Project in Mind?
+            <span>Let's Build It.</span>
+        </h2>
+
+        <p>
+            Tell us about your idea and let's explore the right
+            digital solution for your needs.
+        </p>
+
+        <a href="{{ url_for('main.contact') }}" class="btn btn-primary">
+            Start a Project <span>→</span>
+        </a>
+    </div>
+</section>
+
+{% endblock %}

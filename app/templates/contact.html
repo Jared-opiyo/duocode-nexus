@@ -1,0 +1,273 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Contact Us | Duocode Nexus{% endblock %}
+
+{% block meta_description %}
+Get in touch with Duocode Nexus for web development, custom software, mobile applications, data analytics and digital marketing solutions.
+{% endblock %}
+
+{% block og_title %}Contact Duocode Nexus | Let's Build Something Remarkable{% endblock %}
+
+{% block og_description %}
+Have a project or an idea? Talk to Duocode Nexus and let's explore how technology can help your business grow.
+{% endblock %}
+
+{% block content %}
+
+<!-- CONTACT HERO -->
+<section class="contact-hero">
+    <div class="container contact-hero-inner">
+        <span class="eyebrow">
+            <span class="eyebrow-line"></span>
+            LET'S START A CONVERSATION
+        </span>
+
+        <h1>
+            Have an idea?
+            <span>Let's make it happen.</span>
+        </h1>
+
+        <p>
+            Whether you're planning a new website, developing software,
+            exploring data analytics or improving your digital presence,
+            we'd love to hear what you're working on.
+        </p>
+
+        <div class="contact-hero-note">
+            <span class="contact-status-dot"></span>
+            Tell us what you need. Let's explore the possibilities.
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT FORM SECTION -->
+<section class="contact-main-section">
+    <div class="container contact-layout">
+
+        <!-- CONTACT INFORMATION -->
+        <aside class="contact-info-panel">
+            <span class="contact-info-eyebrow">GET IN TOUCH</span>
+
+            <h2>
+                Let's discuss your
+                <span>next big idea.</span>
+            </h2>
+
+            <p>
+                Share a little about your project, challenge or business
+                goals. Our team will be happy to hear from you.
+            </p>
+
+            <div class="contact-info-divider"></div>
+
+            <div class="contact-info-item">
+                <div class="contact-info-icon">01</div>
+                <div>
+                    <h3>Start a conversation</h3>
+                    <p>Tell us about your idea or project requirements.</p>
+                </div>
+            </div>
+
+            <div class="contact-info-item">
+                <div class="contact-info-icon">02</div>
+                <div>
+                    <h3>Explore solutions</h3>
+                    <p>We'll discuss suitable approaches and possibilities.</p>
+                </div>
+            </div>
+
+            <div class="contact-info-item">
+                <div class="contact-info-icon">03</div>
+                <div>
+                    <h3>Move forward</h3>
+                    <p>Let's turn the right ideas into practical solutions.</p>
+                </div>
+            </div>
+
+            <div class="contact-whatsapp-card">
+                <div class="contact-whatsapp-symbol">W</div>
+                <div>
+                    <span>WHATSAPP</span>
+                    <strong>+254 102 626 330</strong>
+                    <p>Reach us directly on WhatsApp.</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ENQUIRY FORM -->
+        <div class="contact-form-card">
+            <div class="contact-form-heading">
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    PROJECT ENQUIRY
+                </span>
+
+                <h2>Tell us about your project.</h2>
+
+                <p>
+                    Complete the form below. Your enquiry will be prepared
+                    as a WhatsApp message.
+                </p>
+            </div>
+
+            <form id="whatsappContactForm" class="contact-form">
+
+                <div class="contact-form-row">
+                    <div class="contact-field">
+                        <label for="contactName">Full name <span>*</span></label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Your full name"
+                            autocomplete="name"
+                            maxlength="100"
+                            required>
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactEmail">Email address <span>*</span></label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            maxlength="150"
+                            required>
+                    </div>
+                </div>
+
+                <div class="contact-form-row">
+                    <div class="contact-field">
+                        <label for="contactPhone">Phone number</label>
+                        <input
+                            type="tel"
+                            id="contactPhone"
+                            name="phone"
+                            placeholder="+254 7XX XXX XXX"
+                            autocomplete="tel"
+                            maxlength="30">
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactService">What do you need? <span>*</span></label>
+                        <select id="contactService" name="service" required>
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Custom Software Solutions">Custom Software Solutions</option>
+                            <option value="Mobile Applications">Mobile Applications</option>
+                            <option value="Data Analytics & Business Intelligence">Data Analytics & Business Intelligence</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="Multiple Services">Multiple Services</option>
+                            <option value="Other Enquiry">Other Enquiry</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="contact-field">
+                    <label for="contactSubject">Subject</label>
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        name="subject"
+                        placeholder="Brief subject of your enquiry"
+                        maxlength="150">
+                </div>
+
+                <div class="contact-field">
+                    <label for="contactMessage">Tell us about your project <span>*</span></label>
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="6"
+                        placeholder="Describe your idea, project requirements or the challenge you would like us to solve..."
+                        maxlength="3000"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-btn">
+                    <span>Send Message on WhatsApp</span>
+                    <span class="contact-submit-arrow" aria-hidden="true">↗</span>
+                </button>
+
+                <p class="contact-form-disclaimer">
+                    WhatsApp will open with your message prepared.
+                    Review it and press Send to submit your enquiry.
+                </p>
+
+                <p id="contactFormStatus" class="contact-form-status"
+                   role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- CLOSING CTA -->
+<section class="contact-bottom-cta">
+    <div class="container">
+        <span class="contact-info-eyebrow">DUOCODE NEXUS</span>
+        <h2>Building digital future.</h2>
+        <p>Technology. Creativity. Innovation.</p>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("whatsappContactForm");
+    const status = document.getElementById("contactFormStatus");
+
+    if (!form) return;
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!form.reportValidity()) return;
+
+        const name = document.getElementById("contactName").value.trim();
+        const email = document.getElementById("contactEmail").value.trim();
+        const phone = document.getElementById("contactPhone").value.trim();
+        const service = document.getElementById("contactService").value;
+        const subject = document.getElementById("contactSubject").value.trim();
+        const message = document.getElementById("contactMessage").value.trim();
+
+        const whatsappMessage = [
+            "NEW PROJECT ENQUIRY",
+            "------------------------------",
+            "",
+            "Name: " + name,
+            "Email: " + email,
+            "Phone: " + (phone || "Not provided"),
+            "Service: " + service,
+            "Subject: " + (subject || "Not provided"),
+            "",
+            "PROJECT DETAILS:",
+            message,
+            "",
+            "Sent via Duocode Nexus website."
+        ].join("\n");
+
+        const whatsappURL =
+            "https://wa.me/254102626330?text=" +
+            encodeURIComponent(whatsappMessage);
+
+        const whatsappWindow = window.open(
+            whatsappURL,
+            "_blank",
+            "noopener,noreferrer"
+        );
+
+        if (whatsappWindow) {
+            status.textContent = "WhatsApp has been opened. Review your message and press Send.";
+        } else {
+            status.textContent = "Your browser blocked the new window. Please allow pop-ups and try again.";
+        }
+    });
+});
+</script>
+{% endblock %}
