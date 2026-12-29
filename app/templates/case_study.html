@@ -1,0 +1,199 @@
+{% extends "base.html" %}
+
+{% block title %}{{ project.title }} Case Study | Duocode Nexus{% endblock %}
+{% block meta_description %}{{ project.summary }} Explore the strategy, approach and digital solution developed by Duocode Nexus.{% endblock %}
+{% block og_title %}{{ project.title }} | Duocode Nexus{% endblock %}
+{% block og_description %}{{ project.summary }}{% endblock %}
+
+{% block content %}
+<main class="case-study-page editorial-case-study">
+
+    <!-- PROJECT HERO -->
+    <section class="cs-hero">
+        <div class="container">
+            <a class="cs-back" href="{{ url_for('main.portfolio') }}">
+                <span>&larr;</span> Selected work
+            </a>
+
+            <div class="cs-hero-grid">
+                <div class="cs-hero-copy">
+                    <span class="cs-kicker">DUOCODE NEXUS / PROJECT {{ project.number }}</span>
+                    <p class="cs-overline">{{ project.category }}</p>
+                    <h1>{{ project.title }}</h1>
+                    <p class="cs-intro">{{ project.summary }}</p>
+
+                    <div class="cs-meta">
+                        <span>{{ project.location }}</span>
+                        <span>Project {{ project.number }}</span>
+                    </div>
+
+                    <div class="cs-hero-actions">
+                        {% if project.live_url %}
+                        <a class="cs-button cs-button-primary"
+                           href="{{ project.live_url }}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Explore live project <span>&nearr;</span>
+                        </a>
+                        {% endif %}
+                        <a class="cs-button cs-button-outline"
+                           href="{{ url_for('main.contact') }}">
+                            Start a project <span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="cs-identity-panel">
+                    <div class="cs-orbit cs-orbit-one"></div>
+                    <div class="cs-orbit cs-orbit-two"></div>
+
+                    <span class="cs-panel-index">PROJECT / {{ project.number }}</span>
+
+                    {% if project.logo %}
+                    <div class="cs-logo-frame">
+                        <img src="{{ url_for('static', filename=project.logo) }}"
+                             alt="{{ project.title }} logo">
+                    </div>
+                    {% else %}
+                    <div class="cs-monogram">
+                        {{ project.title[:1] }}
+                    </div>
+                    {% endif %}
+
+                    <div class="cs-panel-caption">
+                        <span>SELECTED DIGITAL EXPERIENCE</span>
+                        <strong>{{ project.title }}</strong>
+                    </div>
+
+                    <span class="cs-panel-footer">BUILDING DIGITAL FUTURE.</span>
+                </div>
+            </div>
+
+            <div class="cs-hero-bottom">
+                <span>STRATEGY</span><i></i>
+                <span>DESIGN</span><i></i>
+                <span>DEVELOPMENT</span><i></i>
+                <span>DELIVERY</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT STORY -->
+    <section class="cs-story">
+        <div class="container">
+
+            <div class="cs-section-heading">
+                <span class="cs-section-number">01 / THE PROJECT</span>
+                <div>
+                    <span class="cs-kicker">THE BIGGER PICTURE</span>
+                    <h2>Every good solution<br><em>starts with understanding.</em></h2>
+                </div>
+            </div>
+
+            <div class="cs-story-grid">
+                <div class="cs-story-lead">
+                    <span class="cs-mini-label">PROJECT OVERVIEW</span>
+                    <p>{{ project.overview }}</p>
+                </div>
+
+                <div class="cs-story-detail">
+                    <div>
+                        <span class="cs-mini-label">THE CONTEXT</span>
+                        <p>{{ project.context }}</p>
+                    </div>
+                    <div>
+                        <span class="cs-mini-label">THE PROJECT FOCUS</span>
+                        <p>{{ project.focus }}</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-challenge-band">
+                <span class="cs-challenge-index">THE<br>OBJECTIVE</span>
+                <p>Translate the project's needs into a purposeful digital experience — one that communicates clearly, works intuitively and supports the organisation's objectives.</p>
+                <span class="cs-challenge-mark">↗</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECT PROCESS ANALYSIS -->
+    <section class="cs-process-analysis">
+        <div class="container">
+
+            <div class="cs-section-heading">
+                <span class="cs-section-number">02 / PROCESS ANALYSIS</span>
+                <div>
+                    <span class="cs-kicker">FROM NEED TO SOLUTION</span>
+                    <h2>Understanding the need.<br><em>Connecting the solution.</em></h2>
+                    <p class="cs-heading-description">
+                        A project-specific view of the challenge, thinking, digital response
+                        and practical value behind this work.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cs-flow" aria-label="Four-stage project process">
+                {% for step in process %}
+                <article class="cs-flow-step">
+                    <div class="cs-flow-top">
+                        <span class="cs-flow-number">{{ step.stage }}</span>
+                        <span class="cs-flow-label">{{ step.label }}</span>
+                    </div>
+
+                    <div class="cs-flow-node" aria-hidden="true">
+                        <span></span>
+                    </div>
+
+                    <h3>{{ step.title }}</h3>
+                    <p>{{ step.detail }}</p>
+
+                    {% if not loop.last %}
+                    <span class="cs-flow-connector" aria-hidden="true">?</span>
+                    {% endif %}
+                </article>
+                {% endfor %}
+            </div>
+
+            <div class="cs-analysis-note">
+                <span class="cs-analysis-note-mark">i</span>
+                <p>
+                    The value described here reflects the project's scope and intended
+                    practical contribution. It does not represent independently measured
+                    performance or business growth.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECT CLOSING -->
+    <section class="cs-closing">
+        <div class="container">
+            <span class="cs-kicker">THE WORK SPEAKS THROUGH THE EXPERIENCE</span>
+            <h2>Thoughtfully built.<br><em>Ready for what's next.</em></h2>
+            <p>Explore the project or talk to us about creating a digital solution for your organisation.</p>
+
+            <div class="cs-closing-actions">
+                {% if project.live_url %}
+                <a class="cs-button cs-button-gold"
+                   href="{{ project.live_url }}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit live website <span>&nearr;</span>
+                </a>
+                {% endif %}
+                <a class="cs-button cs-button-white"
+                   href="{{ url_for('main.contact') }}">
+                    Discuss your project <span>&rarr;</span>
+                </a>
+            </div>
+
+            <a class="cs-back-bottom" href="{{ url_for('main.portfolio') }}">
+                &larr; Back to selected work
+            </a>
+        </div>
+    </section>
+
+</main>
+{% endblock %}

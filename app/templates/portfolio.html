@@ -3,317 +3,363 @@
 {% block title %}Our Work | Duocode Nexus{% endblock %}
 
 {% block meta_description %}
-Explore selected Duocode Nexus projects in fashion e-commerce, engineering, corporate websites and business digital solutions.
+Explore selected digital projects by Duocode Nexus across e-commerce, hospitality, education, engineering and business websites.
 {% endblock %}
 
-{% block og_title %}Our Portfolio | Duocode Nexus{% endblock %}
+{% block og_title %}Our Work | Duocode Nexus{% endblock %}
 
 {% block og_description %}
-Discover digital projects and collaborations by Duocode Nexus.
+A selection of digital experiences and collaborations by Duocode Nexus.
 {% endblock %}
 
 {% block content %}
 
-<!-- PORTFOLIO HERO -->
-<section class="hero-section">
-    <div class="container hero-grid">
-        <div class="hero-content reveal">
-            <span class="eyebrow">
-                <span class="eyebrow-line"></span>
-                OUR PORTFOLIO
-            </span>
+<main class="works-page">
 
-            <h1>
-                Ideas Become
-                <span>Real Experiences.</span>
-            </h1>
+    <!-- EDITORIAL INTRODUCTION -->
+    <section class="works-intro">
+        <div class="container works-intro-inner">
 
-            <p class="hero-description">
-                Explore a selection of projects and collaborations
-                that reflect our approach to technology, creativity
-                and purposeful digital development.
-            </p>
-
-            <div class="hero-actions">
-                <a href="#featured-projects" class="btn btn-primary">
-                    Explore Projects <span>↓</span>
-                </a>
-
-                <a href="{{ url_for('main.contact') }}" class="btn btn-outline">
-                    Start Your Project
-                </a>
-            </div>
-        </div>
-
-        <div class="hero-visual reveal">
-    <div class="hero-visual-frame shared-hero-image-frame">
-        <img
-            src="{{ url_for('static', filename='images/duocode-shared-hero.jpg') }}"
-            alt="Laptop displaying lines of programming code on a busy desk"
-            class="shared-hero-image"
-            loading="eager"
-            decoding="async">
-        <div class="shared-hero-image-overlay"></div>
-        <div class="shared-hero-image-caption">
-            <span>DUOCODE NEXUS</span>
-            <strong>Building digital future.</strong>
-        </div>
-    </div>
-</div>
-    </div>
-</section>
-
-
-<!-- PROJECTS -->
-<section class="section portfolio-section" id="featured-projects">
-    <div class="container">
-
-        <div class="section-heading reveal">
-            <div>
-                <span class="eyebrow">
-                    <span class="eyebrow-line"></span>
-                    SELECTED PROJECTS
+            <div class="works-intro-copy reveal">
+                <span class="works-kicker">
+                    <span></span> THE DUOCODE NEXUS PORTFOLIO
                 </span>
 
-                <h2>
-                    Work that reflects
-                    <span>our creativity.</span>
-                </h2>
+                <h1>
+                    Digital thinking.<br>
+                    <em>Real-world impact.</em>
+                </h1>
+
+                <p>
+                    We bring ideas to life through purposeful websites,
+                    digital platforms and technology solutions.
+                    Explore some of the work and collaborations behind
+                    what we do.
+                </p>
+
+                <div class="works-intro-actions">
+                    <a href="#selected-work" class="works-button works-button-dark">
+                        Explore selected work <span>&darr;</span>
+                    </a>
+                    <a href="{{ url_for('main.contact') }}" class="works-text-link">
+                        Have a project in mind? <span>&rarr;</span>
+                    </a>
+                </div>
             </div>
 
-            <p>
-                Different industries. Different challenges.
-                A shared commitment to creating meaningful
-                digital experiences.
-            </p>
+            <div class="works-intro-art reveal" aria-label="Duocode Nexus digital work illustration">
+                <div class="works-art-topline">
+                    <span>DESIGN / DEVELOPMENT / DIGITAL</span>
+                    <span>DN — 01</span>
+                </div>
+
+                <div class="works-art-main">
+                    <span class="works-art-small">IDEAS INTO</span>
+                    <strong>Digital<br><i>possibility.</i></strong>
+                    <div class="works-art-orbit works-art-orbit-one"></div>
+                    <div class="works-art-orbit works-art-orbit-two"></div>
+                    <div class="works-art-core"></div>
+                </div>
+
+                <div class="works-art-footer">
+                    <span>BUILDING DIGITAL FUTURE.</span>
+                    <span>EST. DUOCODE NEXUS</span>
+                </div>
+            </div>
+
         </div>
+    </section>
 
-        <div class="portfolio-grid">
 
-            <!-- 01. LIZOLA FASHION -->
-            <article class="portfolio-card portfolio-card-large reveal">
-                <div class="portfolio-image portfolio-image-lizola">
-                    <span class="portfolio-placeholder">LIZOLA</span>
-                    <span class="portfolio-open">&nearr;</span>
+    <!-- WORK INTRODUCTION -->
+    <section class="works-collection" id="selected-work">
+        <div class="container">
+
+            <div class="works-section-heading reveal">
+                <div>
+                    <span class="works-kicker">
+                        <span></span> SELECTED PROJECTS
+                    </span>
+                    <h2>Different challenges.<br><em>Purposeful solutions.</em></h2>
                 </div>
-                <div class="portfolio-info">
-                    <div>
-                        <h3>Lizola Fashion</h3>
-                        <span>Fashion &middot; E-Commerce</span>
-                        <p>
-                            An e-commerce project focused on presenting
-                            fashion products through a digital shopping
-                            experience.
-                        </p>
+
+                <p>
+                    Our work spans different industries, needs and
+                    digital experiences. Each project starts with
+                    understanding what matters.
+                </p>
+            </div>
+
+
+            <!-- FEATURED PROJECT -->
+            <article class="works-featured reveal">
+                <div class="works-featured-visual works-visual-barracuda">
+                    <img class="works-client-logo works-client-logo-featured" src="{{ url_for('static', filename='images/barracuda-logo.png') }}" alt="Barracuda Resort logo">
+                    <div class="works-visual-meta">
+                        <span>FEATURED PROJECT / 05</span>
+                        <span>HOSPITALITY</span>
                     </div>
-                    <span class="portfolio-index">01</span>
-                </div>
-            </article>
 
-            <!-- 02. BURHANI ENGINEERS -->
-            <article class="portfolio-card reveal">
-                <div class="portfolio-image portfolio-image-burhani">
-                    <span class="portfolio-placeholder">BE</span>
-                    <span class="portfolio-open">&nearr;</span>
-                </div>
-                <div class="portfolio-info">
-                    <div>
-                        <h3>Burhani Engineers</h3>
-                        <span>Engineering &middot; Corporate</span>
-                        <p>
-                            A corporate digital presence for communicating
-                            engineering services and business identity.
-                        </p>
+                    <div class="works-resort-art">
+                        <span class="works-resort-label">BARRACUDA RESORT</span>
+                        <strong>Escape.<br><i>Unwind.</i></strong>
+                        <span class="works-resort-line"></span>
+                        <small>A DIGITAL HOSPITALITY EXPERIENCE</small>
                     </div>
-                    <span class="portfolio-index">02</span>
-                </div>
-            </article>
 
-            <!-- 03. MKURUGENZI -->
-            <a href="https://mkurugenzi.ke/"
-               class="portfolio-card reveal"
-               target="_blank" rel="noopener noreferrer">
-                <div class="portfolio-image portfolio-image-mkurugenzi">
-                    <span class="portfolio-placeholder">MKURUGENZI</span>
-                    <span class="portfolio-open">&nearr;</span>
-                </div>
-                <div class="portfolio-info">
-                    <div>
-                        <h3>Mkurugenzi</h3>
-                        <span>Fashion &middot; E-Commerce</span>
-                        <p>
-                            A fashion e-commerce collaboration developed
-                            through a partnership.
-                        </p>
-                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
+                    <div class="works-visual-bottom">
+                        <span>WEBSITE &amp; MANAGEMENT PLATFORM</span>
+                        <span>KENYA</span>
                     </div>
-                    <span class="portfolio-index">03</span>
                 </div>
-            </a>
 
-            <!-- 04. BESPOKE CASKETS -->
-            <a href="https://bespokecasketske.com/"
-               class="portfolio-card reveal"
-               target="_blank" rel="noopener noreferrer">
-                <div class="portfolio-image portfolio-image-bespoke">
-                    <span class="portfolio-placeholder">BESPOKE</span>
-                    <span class="portfolio-open">&nearr;</span>
-                </div>
-                <div class="portfolio-info">
+                <div class="works-featured-info">
                     <div>
-                        <h3>Bespoke Caskets</h3>
-                        <span>Business &middot; E-Commerce</span>
-                        <p>
-                            A business website and e-commerce platform
-                            supporting product presentation and customer
-                            enquiries.
-                        </p>
-                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
-                    </div>
-                    <span class="portfolio-index">04</span>
-                </div>
-            </a>
-
-            <!-- 05. BARRACUDA RESORT -->
-            <a href="https://barracudaresort.ac.ke/"
-               class="portfolio-card reveal"
-               target="_blank" rel="noopener noreferrer">
-                <div class="portfolio-image portfolio-image-barracuda">
-                    <span class="portfolio-placeholder">BARRACUDA</span>
-                    <span class="portfolio-open">&nearr;</span>
-                </div>
-                <div class="portfolio-info">
-                    <div>
+                        <span class="works-project-category">HOSPITALITY / WEB DEVELOPMENT</span>
                         <h3>Barracuda Resort</h3>
-                        <span>Hospitality &middot; Resort Website</span>
                         <p>
-                            A hospitality digital platform featuring a
-                            public resort website, accommodation booking
-                            and management functionality.
+                            A hospitality platform combining a public-facing
+                            resort website with accommodation booking and
+                            management functionality.
                         </p>
-                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
                     </div>
-                    <span class="portfolio-index">05</span>
-                </div>
-            </a>
 
-            <!-- 06. ACACIA RIDGE SCHOOLS -->
-            <a href="https://acaciaridgeschools.com/"
-               class="portfolio-card reveal"
-               target="_blank" rel="noopener noreferrer">
-                <div class="portfolio-image portfolio-image-acacia">
-                    <span class="portfolio-placeholder">ACACIA RIDGE</span>
-                    <span class="portfolio-open">&nearr;</span>
-                </div>
-                <div class="portfolio-info">
-                    <div>
-                        <h3>Acacia Ridge Schools</h3>
-                        <span>Education &middot; School Website</span>
-                        <p>
-                            A digital presence for a school communicating
-                            its educational offering, learning environment
-                            and institutional identity.
-                        </p>
-                        <span class="portfolio-status">WEBSITE AVAILABLE</span>
-                    </div>
-                    <span class="portfolio-index">06</span>
-                </div>
-            </a>
-
-            <!-- 07. KINGS & QUEENS ACADEMY -->
-            <article class="portfolio-card reveal">
-                <div class="portfolio-image portfolio-image-kings">
-                    <span class="portfolio-placeholder">KINGS & QUEENS</span>
-                    <span class="portfolio-open">&nearr;</span>
-                </div>
-                <div class="portfolio-info">
-                    <div>
-                        <h3>Kings &amp; Queens Academy</h3>
-                        <span>Education &middot; School Website</span>
-                        <p>
-                            An ongoing school website development project
-                            focused on presenting the institution and its
-                            educational programmes.
-                        </p>
-                        <span class="portfolio-status">ONGOING PROJECT</span>
-                    </div>
-                    <span class="portfolio-index">07</span>
+                    <a href="{{ url_for('main.case_study', slug='barracuda-resort') }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="works-project-link">
+                        Explore More <span>&rarr;</span>
+                    </a>
                 </div>
             </article>
 
+
+            <!-- PROJECT COLLECTION -->
+            <div class="works-project-grid">
+
+                <article class="works-project reveal">
+                    <a href="{{ url_for('main.case_study', slug='bespoke-caskets') }}"
+                       target="_blank" rel="noopener noreferrer"
+                       class="works-project-visual works-visual-bespoke">
+                        <span class="works-project-number">01 / BUSINESS</span>
+                        <div class="works-bespoke-art">
+                    <img class="works-client-logo" src="{{ url_for('static', filename='images/bespoke logo.jpeg') }}" alt="Bespoke Caskets logo">
+                            <span>BESPOKE</span>
+                            <strong>Crafted with<br>care.</strong>
+                            <small>CASKET AND COFFIN CONSULTANTS</small>
+                        </div>
+                        <span class="works-project-arrow">&nearr;</span>
+                    </a>
+                    <div class="works-project-details">
+                        <div>
+                            <h3>Bespoke Caskets</h3>
+                            <span>Business / E-commerce</span>
+                            <p>
+                                A business website and digital product
+                                presentation platform supporting customer
+                                enquiries and product discovery.
+                            </p>
+                        </div>
+                        <a href="{{ url_for('main.case_study', slug='bespoke-caskets') }}" class="works-project-explore">Explore More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+
+                <article class="works-project reveal">
+                    <a href="{{ url_for('main.case_study', slug='acacia-ridge-schools') }}"
+                       target="_blank" rel="noopener noreferrer"
+                       class="works-project-visual works-visual-acacia">
+                        <span class="works-project-number">02 / EDUCATION</span>
+                        <div class="works-acacia-art">
+                            <span>ACACIA RIDGE</span>
+                            <strong>Learning<br>without limits.</strong>
+                            <small>EDUCATION / INSTITUTIONAL WEBSITE</small>
+                        </div>
+                        <span class="works-project-arrow">&nearr;</span>
+                    </a>
+                    <div class="works-project-details">
+                        <div>
+                            <h3>Acacia Ridge Schools</h3>
+                            <span>Education / School Website</span>
+                            <p>
+                                An institutional digital presence presenting
+                                the school's educational offering and identity.
+                            </p>
+                        </div>
+                        <a href="{{ url_for('main.case_study', slug='acacia-ridge-schools') }}" class="works-project-explore">Explore More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+
+                <article class="works-project reveal">
+                    <a href="{{ url_for('main.case_study', slug='mkurugenzi') }}"
+                       target="_blank" rel="noopener noreferrer"
+                       class="works-project-visual works-visual-mkurugenzi">
+                        <span class="works-project-number">03 / E-COMMERCE</span>
+                        <div class="works-fashion-art">
+                            <span>MKURUGENZI</span>
+                            <strong>Style<br>meets identity.</strong>
+                            <small>FASHION / DIGITAL COMMERCE</small>
+                        </div>
+                        <span class="works-project-arrow">&nearr;</span>
+                    </a>
+                    <div class="works-project-details">
+                        <div>
+                            <h3>Mkurugenzi</h3>
+                            <span>Fashion / E-commerce</span>
+                            <p>
+                                A fashion e-commerce collaboration developed
+                                through a digital partnership.
+                            </p>
+                        </div>
+                        <a href="{{ url_for('main.case_study', slug='mkurugenzi') }}" class="works-project-explore">Explore More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+
+                <article class="works-project reveal">
+                    <div class="works-project-visual works-visual-lizola">
+                        <span class="works-project-number">04 / FASHION</span>
+                        <div class="works-fashion-art">
+                            <span>LIZOLA FASHION</span>
+                            <strong>Everyday style.<br>Online.</strong>
+                            <small>FASHION / E-COMMERCE CONCEPT</small>
+                        </div>
+                    </div>
+                    <div class="works-project-details">
+                        <div>
+                            <h3>Lizola Fashion</h3>
+                            <span>Fashion / E-commerce</span>
+                            <p>
+                                An e-commerce project focused on presenting
+                                fashion products through a digital shopping
+                                experience.
+                            </p>
+                        </div>
+                        <a href="{{ url_for('main.case_study', slug='lizola-fashion') }}" class="works-project-explore">Explore More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+
+                <article class="works-project reveal">
+                    <div class="works-project-visual works-visual-burhani">
+                        <span class="works-project-number">05 / ENGINEERING</span>
+                        <div class="works-engineering-art">
+                            <span>BE</span>
+                            <strong>Engineering<br>your vision.</strong>
+                            <small>BURHANI ENGINEERS</small>
+                        </div>
+                    </div>
+                    <div class="works-project-details">
+                        <div>
+                            <h3>Burhani Engineers</h3>
+                            <span>Engineering / Corporate</span>
+                            <p>
+                                A corporate digital presence for communicating
+                                engineering services and business identity.
+                            </p>
+                        </div>
+                        <a href="{{ url_for('main.case_study', slug='burhani-engineers') }}" class="works-project-explore">Explore More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+
+                <article class="works-project reveal">
+                    <a href="{{ url_for('main.case_study', slug='kings-queens-academy') }}"
+                       target="_blank" rel="noopener noreferrer"
+                       class="works-project-visual works-visual-kings">
+                        <span class="works-project-number">06 / EDUCATION</span>
+                        <div class="works-school-art">
+                    <img class="works-client-logo" src="{{ url_for('static', filename='images/kings-queens-academy-logo.png') }}" alt="Kings & Queens Academy logo">
+                            <span>KINGS &amp; QUEENS ACADEMY</span>
+                            <strong>Born to<br>Excel.</strong>
+                            <small>EDUCATION / SCHOOL WEBSITE</small>
+                        </div>
+                        <span class="works-project-arrow">&nearr;</span>
+                    </a>
+                    <div class="works-project-details">
+                        <div>
+                            <h3>Kings &amp; Queens Academy</h3>
+                            <span>Education / School Website</span>
+                            <p>
+                                A school website presenting the institution,
+                                its educational programmes and school life.
+                            </p>
+                        </div>
+                        <a href="{{ url_for('main.case_study', slug='kings-queens-academy') }}" class="works-project-explore">Explore More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="works-collection-note">
+                <span></span>
+                Selected work includes completed projects, collaborations
+                and ongoing development.
+            </div>
+
         </div>
-    </div>
-</section>
+    </section>
 
 
-<!-- OUR PHILOSOPHY -->
-<section class="section approach-section">
-    <div class="container approach-grid">
+    <!-- OUR APPROACH -->
+    <section class="works-approach">
+        <div class="container works-approach-inner">
 
-        <div class="approach-visual portfolio-approach-visual reveal">
-            <img
-                src="{{ url_for('static', filename='images/jesse-collins-FFPqqU97fkk-unsplash.jpg') }}"
-                alt="Creative workspace representing technology and digital innovation"
-                loading="lazy"
-                decoding="async">
+            <div class="works-approach-art reveal">
+                <img
+                    src="{{ url_for('static', filename='images/duocode-approach.jpg') }}"
+                    alt="Creative technology workspace"
+                    loading="lazy"
+                    decoding="async">
+                <span>THOUGHTFUL BY DESIGN.</span>
+            </div>
+
+            <div class="works-approach-copy reveal">
+                <span class="works-kicker">
+                    <span></span> BEHIND EVERY PROJECT
+                </span>
+
+                <h2>Good technology<br><em>starts with understanding.</em></h2>
+
+                <p>
+                    We take time to understand the people, businesses
+                    and goals behind every project. That understanding
+                    shapes the design, functionality and technology
+                    we bring together.
+                </p>
+
+                <a href="{{ url_for('main.services') }}"
+                   class="works-button works-button-light">
+                    Discover what we do <span>&rarr;</span>
+                </a>
+            </div>
+
         </div>
+    </section>
 
-        <div class="approach-content reveal">
-            <span class="eyebrow">
-                <span class="eyebrow-line"></span>
-                BEHIND THE WORK
+
+    <!-- FINAL INVITATION -->
+    <section class="works-final-cta">
+        <div class="container works-final-inner reveal">
+            <span class="works-kicker">
+                <span></span> HAVE AN IDEA?
             </span>
 
-            <h2>
-                Every project
-                <span>starts with an idea.</span>
-            </h2>
+            <h2>Let's make something<br><em>worth experiencing.</em></h2>
 
             <p>
-                We believe meaningful digital work begins with
-                understanding the people, businesses and goals
-                behind each project.
+                Tell us what you're building. Let's explore what
+                technology can make possible.
             </p>
 
-            <p>
-                Our focus is on creating solutions that combine
-                thoughtful design, practical functionality and
-                technology that serves a purpose.
-            </p>
-
-            <a href="{{ url_for('main.services') }}" class="btn btn-dark">
-                Explore Our Services <span>→</span>
+            <a href="{{ url_for('main.contact') }}"
+               class="works-button works-button-dark">
+                Start a conversation <span>&nearr;</span>
             </a>
         </div>
+    </section>
 
-    </div>
-</section>
-
-
-<!-- PORTFOLIO CTA -->
-<section class="closing-cta">
-    <div class="container closing-cta-inner reveal">
-
-        <span class="eyebrow">
-            <span class="eyebrow-line"></span>
-            YOUR PROJECT COULD BE NEXT
-        </span>
-
-        <h2>
-            Let's Create
-            <span>Something Remarkable.</span>
-        </h2>
-
-        <p>
-            Have an idea, a business or an organisation ready
-            for its next digital step?
-        </p>
-
-        <a href="{{ url_for('main.contact') }}" class="btn btn-primary">
-            Start a Project <span>→</span>
-        </a>
-
-    </div>
-</section>
+</main>
 
 {% endblock %}
